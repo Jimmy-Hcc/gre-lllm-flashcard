@@ -107,19 +107,19 @@ python main.py
 
 ```
 ┌────────────────────────────────────────────────────────┐
-│  GRE Flashcard - Word 15/30                           │
+│  GRE Flashcard - Word 15/30                            │
 ├────────────────────────────────────────────────────────┤
-│  Word: ABSTRUSE                                       │
+│  Word: ABSTRUSE                                        │
 │                                                        │
-│  Select the correct definition (Use ↑↓ arrows):      │
+│  Select the correct definition (Use ↑↓ arrows):        │
 │                                                        │
-│  ❯ ○ Difficult to understand | 難以理解的              │
-│    ○ Extremely simple | 極其簡單的                     │
-│    ○ Very clear | 非常清楚的                          │
-│    ○ Common knowledge | 常識                          │
-│    ○ Easy to grasp | 容易掌握的                       │
+│  ❯ ○ Difficult to understand | 難以理解的                │
+│    ○ Extremely simple | 極其簡單的                       │ 
+│    ○ Very clear | 非常清楚的                             │
+│    ○ Common knowledge | 常識                            │
+│    ○ Easy to grasp | 容易掌握的                          │
 │                                                        │
-│  Press Enter to submit                                │
+│  Press Enter to submit                                 │
 └────────────────────────────────────────────────────────┘
 ```
 
